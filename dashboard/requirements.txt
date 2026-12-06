@@ -1,6 +1,8 @@
 # Dashboard-only dependencies (used by Streamlit Community Cloud, which reads this file before the root one).
 # No torch needed: the dashboard only reads the saved results.
+# numpy/pandas are ranges, not exact pins, so prebuilt wheels exist for every Python version Streamlit Cloud offers
+# (numpy 2.2.6 has no wheel for Python 3.14 and would fail to build there).
 streamlit==1.56.0
 plotly==6.7.0
-pandas==2.3.3
-numpy==2.2.6
+pandas>=2.3.3,<3
+numpy>=2.2.6,<3
