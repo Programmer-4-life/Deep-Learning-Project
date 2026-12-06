@@ -62,14 +62,16 @@ def sig_line(sig, comp, label=None) -> str:
     r = sig_row(sig, comp)
     if r is None:
         return ""
-    return (f'<div style="margin-top:6px">{verdict(r)}<span class="mono" style="color:#cbd5e1">{label or comp}</span>'
-            f'<span class="mono" style="color:#94a3b8"> · Δ {r["mean_diff"]:+.3f} · p = {r["wilcoxon_p"]:.1e}</span></div>')
+    lab = (label or comp).replace(" vs ", "&nbsp;vs&nbsp;")
+    return (f'<div style="margin-top:8px">{verdict(r)}<span class="mono" style="color:#cbd5e1">{lab}</span>'
+            f'<div class="mono" style="color:#94a3b8;font-size:.8rem;margin:3px 0 0 2px;white-space:nowrap">'
+            f'Δ PR-AUC {r["mean_diff"]:+.3f} · p = {r["wilcoxon_p"]:.1e}</div></div>')
 
 
 # =========================================================================== 1. OVERVIEW
 def page_overview():
     comp, sig, syn = D.comparison(), D.significance(), D.synthetic()
-    ui.frame(diagrams.hero(PRIMARY_LABEL), height=340)
+    ui.frame(diagrams.hero(PRIMARY_LABEL), height=380)
 
     if not comp.empty:
         best = comp.loc[comp["syn_pr_auc_mean"].idxmax()]
@@ -711,7 +713,8 @@ def page_explorer():
         return
     syms = sorted(preds["symbol"].unique())
     counts = preds.groupby("symbol")["anomaly_flag"].sum()
-    sym = c3.selectbox("Stock", syms, index=syms.index("OGDC") if "OGDC" in syms else 0,
+    default_sym = counts.idxmax() if counts.max() > 0 else syms[0]   # open on the stock with the most flags
+    sym = c3.selectbox("Stock", syms, index=syms.index(default_sym),
                        format_func=lambda s: f"{s}  ({int(counts.get(s, 0))} flags)")
     k = c4.slider("Threshold multiplier (1.0 = validation 99th pct)", .5, 3.0, 1.0, .1)
 

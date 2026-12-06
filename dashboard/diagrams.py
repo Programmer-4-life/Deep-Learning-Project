@@ -5,7 +5,7 @@ from __future__ import annotations
 import random
 
 BASE = """<!doctype html><html><head><meta charset="utf-8">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
 <style>
 *{box-sizing:border-box} html,body{margin:0;padding:0;background:transparent;color:#e2e8f0;
 font-family:Inter,'Segoe UI',sans-serif;overflow:hidden}
@@ -34,7 +34,8 @@ def hero(primary_label: str) -> str:
     poly = " ".join(f"{x:.1f},{v:.1f}" for x, v in pts)
     sx, sy = pts[spike]
     css = """
-.hero{position:relative;border-radius:22px;padding:30px 34px;min-height:296px;overflow:hidden;
+html,body{height:100%}
+.hero{position:relative;border-radius:22px;padding:28px 34px;height:calc(100vh - 6px);overflow:hidden;
   background:linear-gradient(135deg,rgba(15,22,38,.92),rgba(10,16,30,.85));border:1px solid rgba(52,211,153,.25);
   display:flex;gap:24px;align-items:center;animation:fadeUp .8s both, glow 6s ease-in-out infinite}
 @keyframes glow{0%,100%{border-color:rgba(52,211,153,.25);box-shadow:0 0 0 rgba(0,0,0,0)}
@@ -42,11 +43,11 @@ def hero(primary_label: str) -> str:
 .hero:before{content:"";position:absolute;inset:-40%;background:conic-gradient(from 0deg,transparent,rgba(52,211,153,.07),transparent 30%);
   animation:spin 14s linear infinite}
 @keyframes spin{to{transform:rotate(360deg)}}
-.left{position:relative;flex:1.25;z-index:2}
-.right{position:relative;flex:1;z-index:2;min-width:300px}
+.left{position:relative;flex:1.6;z-index:2}
+.right{position:relative;flex:1;z-index:2;min-width:260px}
 .eyebrow{font-size:.75rem;letter-spacing:.2em;text-transform:uppercase;color:#34d399;font-weight:700;display:flex;align-items:center}
 .dot{width:9px;height:9px;border-radius:50%;background:#34d399;margin-right:10px;animation:pulse 2s infinite}
-h1{font-size:2.45rem;line-height:1.12;margin:.55rem 0 .7rem;font-weight:800;
+h1{font-size:2.3rem;line-height:1.12;margin:.5rem 0 .6rem;font-weight:800;
   background:linear-gradient(90deg,#e2e8f0,#34d399,#38bdf8,#a78bfa,#e2e8f0);background-size:300% 100%;
   -webkit-background-clip:text;background-clip:text;color:transparent;animation:gradientShift 10s ease infinite}
 p{color:#94a3b8;font-size:1.02rem;line-height:1.55;margin:0 0 1rem;max-width:640px}
