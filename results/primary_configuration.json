@@ -1,0 +1,5 @@
+{
+  "model": "vae",
+  "experiment": "E4",
+  "selection_rule": "highest mean synthetic PR-AUC across folds and anomaly types (E4)"
+}

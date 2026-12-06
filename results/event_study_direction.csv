@@ -1,0 +1,12 @@
+group,n,next_day_up_pct,p_vs_50pct,mean_next_day_pct,median_next_day_pct,next_5d_up_pct,mean_next_5d_pct
+normal days,27290,46.6,0.0,0.109,-0.111,47.6,0.34
+flagged days (all),294,57.5,0.012,1.199,0.625,48.3,1.46
+"flagged, day was UP",151,58.3,0.05,1.716,0.831,45.6,2.12
+"flagged, day was DOWN",143,56.6,0.132,0.654,0.314,51.1,0.76
+"normal, day was UP",12730,50.5,0.308,0.392,0.031,47.0,0.47
+"normal, day was DOWN",14560,43.2,0.0,-0.139,-0.226,48.0,0.22
+category: price,107,52.3,0.699,0.792,0.138,44.8,1.32
+category: joint_pattern,96,55.2,0.358,1.183,0.642,42.1,-0.63
+category: settlement,40,77.5,0.001,2.63,1.842,71.8,6.58
+category: volume+settlement,10,70.0,0.344,3.062,3.152,80.0,4.98
+category: price+settlement,4,75.0,0.625,1.006,1.335,75.0,2.94

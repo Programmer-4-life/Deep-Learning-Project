@@ -1,0 +1,7 @@
+model,with_settlement,without,flagged_with,flagged_without,only_with_settlement,only_without_settlement,both
+gru_ae,E3,E1,655,564,228,137,427
+gru_ae,E4,E2,523,512,170,159,353
+lstm_ae,E3,E1,674,607,214,147,460
+lstm_ae,E4,E2,639,533,230,124,409
+vae,E3,E1,331,340,138,147,193
+vae,E4,E2,294,289,136,131,158

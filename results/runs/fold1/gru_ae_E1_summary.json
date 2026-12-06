@@ -1,0 +1,26 @@
+{
+  "model": "gru_ae",
+  "experiment": "E1",
+  "fold": "fold1",
+  "best_val_loss": 0.4255923397974534,
+  "epochs_run": 30,
+  "train_seconds": 463.2,
+  "n_params": 31447,
+  "threshold_overall": 3.6574721336364746,
+  "val_score_median": 0.147054523229599,
+  "test_score_median": 0.157616525888443,
+  "test_score_p99": 4.742097167968747,
+  "val_recon_error_mean": 0.3817877471446991,
+  "test_recon_error_mean": 0.4756414592266083,
+  "test_recon_error_median": 0.157616525888443,
+  "real_test_windows": 6099,
+  "real_test_flag_rate": 0.01688801442859485,
+  "test_price_error_mean": 0.4756414592266083,
+  "test_volume_error_mean": NaN,
+  "test_settlement_error_mean": NaN,
+  "real_cat_share_price": 1.0,
+  "thresholds": {
+    "overall": 3.6574721336364746,
+    "price": 3.6574721336364746
+  }
+}

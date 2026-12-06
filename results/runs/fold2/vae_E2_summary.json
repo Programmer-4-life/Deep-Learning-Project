@@ -1,0 +1,30 @@
+{
+  "model": "vae",
+  "experiment": "E2",
+  "fold": "fold2",
+  "best_val_loss": 1.0629215691788976,
+  "epochs_run": 30,
+  "train_seconds": 883.2,
+  "n_params": 33586,
+  "threshold_overall": 2.4161417484283447,
+  "val_score_median": 0.7488731741905212,
+  "test_score_median": 0.6011573076248169,
+  "test_score_p99": 2.4521653270721435,
+  "val_recon_error_mean": 0.8561044335365295,
+  "test_recon_error_mean": 0.7354692816734314,
+  "test_recon_error_median": 0.24060368537902832,
+  "real_test_windows": 5773,
+  "real_test_flag_rate": 0.010566429932444136,
+  "test_price_error_mean": 0.7625938057899475,
+  "test_volume_error_mean": 0.6092430353164673,
+  "test_settlement_error_mean": NaN,
+  "real_cat_share_price": 0.5081967213114754,
+  "real_cat_share_joint_pattern": 0.3114754098360656,
+  "real_cat_share_volume": 0.16393442622950818,
+  "real_cat_share_price+volume": 0.01639344262295082,
+  "thresholds": {
+    "overall": 2.4161417484283447,
+    "price": 8.20715045928955,
+    "volume": 5.1376953125
+  }
+}

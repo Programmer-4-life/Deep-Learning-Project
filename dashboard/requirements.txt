@@ -1,0 +1,6 @@
+# Dashboard-only dependencies (used by Streamlit Community Cloud, which reads this file before the root one).
+# No torch needed: the dashboard only reads the saved results.
+streamlit==1.56.0
+plotly==6.7.0
+pandas==2.3.3
+numpy==2.2.6

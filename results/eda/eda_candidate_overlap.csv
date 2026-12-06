@@ -1,0 +1,14 @@
+,value
+stock_days,85715.0
+price_candidates,3512.0
+volume_candidates,851.0
+settlement_candidates,1175.0
+price_and_volume,318.0
+price_and_settlement,107.0
+volume_and_settlement,61.0
+all_three,28.0
+price_without_volume,1053.0
+volume_without_price,149.0
+settlement_only,699.0
+price_settlement_opposite,301.0
+share_of_large_price_moves_with_high_volume,0.4120159453302961

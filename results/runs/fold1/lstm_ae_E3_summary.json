@@ -1,0 +1,30 @@
+{
+  "model": "lstm_ae",
+  "experiment": "E3",
+  "fold": "fold1",
+  "best_val_loss": 0.48074076370759444,
+  "epochs_run": 30,
+  "train_seconds": 748.4,
+  "n_params": 42329,
+  "threshold_overall": 2.9014952182769775,
+  "val_score_median": 0.21404078602790833,
+  "test_score_median": 0.21805447340011597,
+  "test_score_p99": 3.9684510850906305,
+  "val_recon_error_mean": 0.39467349648475647,
+  "test_recon_error_mean": 0.48536020517349243,
+  "test_recon_error_median": 0.21805447340011597,
+  "real_test_windows": 6099,
+  "real_test_flag_rate": 0.019839317920970653,
+  "test_price_error_mean": 0.45071616768836975,
+  "test_volume_error_mean": NaN,
+  "test_settlement_error_mean": 0.6174435615539551,
+  "real_cat_share_price": 0.7107438016528925,
+  "real_cat_share_settlement": 0.18181818181818182,
+  "real_cat_share_price+settlement": 0.0743801652892562,
+  "real_cat_share_joint_pattern": 0.03305785123966942,
+  "thresholds": {
+    "overall": 2.9014952182769775,
+    "price": 3.455707550048828,
+    "settlement": 3.6995813846588135
+  }
+}

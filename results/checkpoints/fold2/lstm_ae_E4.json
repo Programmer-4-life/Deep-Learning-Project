@@ -1,0 +1,33 @@
+{
+  "model": "lstm_ae",
+  "experiment": "E4",
+  "fold": "fold2",
+  "finished": true,
+  "best_val_loss": 0.5796168401781155,
+  "epochs_run": 30,
+  "train_seconds": 1171.2,
+  "n_train_windows": 34618,
+  "n_train_dropped_as_extreme": 350,
+  "normal_trim_cut_abs_z": 13.377053260803223,
+  "n_val_windows": 6099,
+  "in_dim": 13,
+  "out_dim": 11,
+  "n_params": 42971,
+  "params": {
+    "hidden": 64,
+    "latent": 16,
+    "layers": 1,
+    "dropout": 0.0
+  },
+  "train_cfg": {
+    "batch_size": 256,
+    "lr": 0.001,
+    "weight_decay": 1e-05,
+    "max_epochs": 30,
+    "patience": 5,
+    "grad_clip": 1.0,
+    "normal_trim_quantile": 0.99
+  },
+  "seed": 42,
+  "window": 10
+}

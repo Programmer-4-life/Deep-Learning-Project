@@ -1,0 +1,35 @@
+{
+  "model": "vae",
+  "experiment": "E3",
+  "fold": "fold1",
+  "finished": true,
+  "best_val_loss": 1.0110471194440669,
+  "epochs_run": 30,
+  "train_seconds": 753.3,
+  "n_train_windows": 30262,
+  "n_train_dropped_as_extreme": 306,
+  "normal_trim_cut_abs_z": 15.571917533874512,
+  "n_val_windows": 4400,
+  "in_dim": 11,
+  "out_dim": 9,
+  "n_params": 33778,
+  "params": {
+    "hidden": 64,
+    "latent": 16,
+    "layers": 1,
+    "beta": 1.0,
+    "kl_warmup_epochs": 5,
+    "mc_samples": 10
+  },
+  "train_cfg": {
+    "batch_size": 256,
+    "lr": 0.001,
+    "weight_decay": 1e-05,
+    "max_epochs": 30,
+    "patience": 5,
+    "grad_clip": 1.0,
+    "normal_trim_quantile": 0.99
+  },
+  "seed": 42,
+  "window": 10
+}

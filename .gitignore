@@ -1,0 +1,20 @@
+# Python / environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Raw source data (large; place files in data/raw/ as described in the README)
+data/raw/
+
+# Large intermediate artefacts, rebuilt by `python main.py`
+data/processed/merged_panel.csv
+data/processed/stocks/
+data/processed/windows*/
+data/synthetic*/
+results/runs/*/*_predictions.csv
+results/runs/*/*_synthetic.csv
+
+# Local Streamlit secrets
+.streamlit/secrets.toml

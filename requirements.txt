@@ -1,0 +1,16 @@
+# Core pipeline (CPU only). Versions = those the reported results were produced with.
+numpy==2.2.6
+pandas==2.3.3
+scipy>=1.11
+scikit-learn==1.7.2
+matplotlib==3.10.7
+# CPU build of PyTorch: pip install torch==2.9.0 --index-url https://download.pytorch.org/whl/cpu
+torch==2.9.0
+
+# Optional - only for the presentation dashboard (streamlit run dashboard/app.py)
+streamlit>=1.50
+plotly>=6.0
+
+# Optional - only for preprocessing/psx_date_repair.py (re-downloading bad/missing PSX dates)
+seleniumbase==4.57.1
+lxml>=4.9
